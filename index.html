@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Бронирование МФЦ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-title">
+        <a href="#" id="doc">Мои документы</a><br>
+        Государственные и муниципальные услуги<br>
+        г.о. Лосино-Петровский
+    </div>
+</header>
+    <div class="container">
+        <h1>Бронирование времени приема в МФЦ</h1>
+        <div class="info">
+            <p>Рабочие часы: 9:00 - 17:00</p>
+            <p>Занятые времена: 10:00, 14:00, 15:30</p>
+            <p>Если выбранное время занято, выберите другое из доступных.</p>
+        </div>
+        <form>
+            <h4 class="userdata">Имя:</h4>
+            <input type="text" id="name" name="name">
+            <h4 class="userdata">Услуга:</h4>
+            <select id="service" name="service">
+                <option value="passport">Паспорт</option>
+                <option value="registration">Регистрация</option>
+            </select>
+            <h4 class="userdata">Дата:</h4>
+            <input type="date" id="date" name="date">
+            <h4 class="userdata">Время:</h4>
+            <input type="time" id="time">
+            <button type="submit">Забронировать</button>
+        </form>
+    </div>
+</body>
+</html>
